@@ -13,5 +13,15 @@
     "id": 3,
     "name": "Fatima",
     "role": "danseuse"
+  },
+  {
+    "name": "Dim",
+    "role": "admin",
+    "id": 4
+  },
+  {
+    "name": "Brenda",
+    "role": "user",
+    "id": 5
   }
 ]
